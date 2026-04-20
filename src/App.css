@@ -1,0 +1,32 @@
+body { background-color: #f4f7f6; font-family: 'Segoe UI', sans-serif; padding: 20px; }
+.container { max-width: 850px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; }
+.subtitle { color: #666; margin-bottom: 30px; font-weight: bold; }
+
+.card { border: 1px solid #eee; padding: 20px; border-radius: 12px; margin-bottom: 25px; }
+.admin-panel { background: #f9f9f9; }
+.input-group { display: flex; gap: 10px; justify-content: center; }
+.input-group input { padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+
+.main-search { width: 85%; padding: 15px; border-radius: 30px; border: 2px solid #3498db; margin-bottom: 15px; font-size: 1rem; }
+.btn-group { display: flex; gap: 10px; justify-content: center; }
+button { padding: 10px 20px; border-radius: 8px; border: none; cursor: pointer; font-weight: 600; transition: 0.3s; }
+
+.btn-add { background: #2ecc71; color: white; }
+.btn-binary { background: #3498db; color: white; }
+.btn-hash { background: #9b59b6; color: white; }
+.btn-race { background: #e67e22; color: white; }
+.btn-greedy { background: #1abc9c; color: white; }
+.btn-del { background: #e74c3c; color: white; }
+
+.stats-bar { background: #e8f6ff; color: #2980b9; padding: 12px; margin: 20px 0; border-radius: 8px; border: 1px solid #3498db; font-size: 0.9rem; }
+
+.lab-zone { background: #fff9db; border: 2px dashed #f1c40f; }
+.greedy-msg { margin-top: 15px; font-size: 0.9rem; color: #856404; background: #fff3cd; padding: 10px; border-radius: 5px; }
+
+.result-card { background: #fff; border-left: 10px solid #3498db; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 20px; display: flex; justify-content: space-between; align-items: center; text-align: left; margin: 20px 0; border-radius: 8px; }
+.tag-avail { color: #27ae60; font-weight: bold; }
+.tag-issued { color: #c0392b; font-weight: bold; }
+
+.inventory { margin-top: 30px; text-align: left; }
+.list-item { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #eee; }
+.btn-status { background: #eee; font-size: 0.8rem; }
